@@ -1,4 +1,4 @@
-Jamvent Wiki
+# Jamvent Wiki
 
 This wiki is an attempt to keep things organized for the software development for jamvent.
 
@@ -7,8 +7,6 @@ Jamvent is is part of the Mass General Brigham Center for COVID Innovation [link
 
 The Jamvent prototype currently is contolled by Labview and a test and measurement hardware package from National instruments.
 The designers of this system desire to have a more low cost solution for the control of this prototype.  This wiki is an attempt to organize information for that effort.
-
-
 * Location of documents for Jamvent: [gdrive](https://drive.google.com/drive/folders/1kQiW6Ypu2XGE8xEUL0YzijkGfQwSeBVa)
 
 * Work breakdown [tasklist](TBD)
