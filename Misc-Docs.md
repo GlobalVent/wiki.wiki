@@ -1,5 +1,5 @@
 # Collection of Misc docs collected from the Jamvent Slack channel 
-[slackChannel](https://app.slack.com/client/T010JR3V8M7/C01100T2P45)
+slackChannel prototype_jamvent: [link](https://app.slack.com/client/T010JR3V8M7/C01100T2P45)
 
 
 * Oxygen Saftey (contributed by Alan Cohen): [pdf](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19960021046.pdf)
