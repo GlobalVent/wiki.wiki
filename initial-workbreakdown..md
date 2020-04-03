@@ -1,0 +1,28 @@
+# Initial work breakdown (subject to change and review).
+
+(in no specific order).
+
+* Review Labview Implementation.
+  * Do block diagram of gross level design.
+  * extract transfer functions from the implementation.
+* Spell out control requirements.
+  * control hardware.
+  * display.
+  * user input.
+* Select a hardware platform.
+  * early proof of concepts?
+* Select software dev language.
+* Select software dev tools.
+* Setup Software dev environment for multiple team members to use.
+  * decide on what OS's supported.
+  * examine the possibility of using containers or vm's to standardize the dev.
+* Design software Architecture (the simpler the better).
+* software test and validation plan.
+  * define approach and requirements.
+* Custom hardware design needed for this project.
+  * hw design.
+  * plan for prototype quantities.
+  * fabrication plan.
+
+
+
