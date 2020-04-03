@@ -3,13 +3,12 @@
 This wiki is an attempt to keep things organized for the software development for jamvent.
 
 Jamvent is is part of the Mass General Brigham Center for COVID Innovation [link](https://covidinnovation.partners.org/)
-* [Jamvent Webpage](https://www.imperial-consultants.co.uk/areasofexpertise/emergency-ventilator/)
+* Jamvent Webpage: [web](https://www.imperial-consultants.co.uk/areasofexpertise/emergency-ventilator/)
+* Power Point presentation: [drive](s.google.com/presentation/d/1EKNnfiA6wIfwTYj07qEa-PI3lD4nngc6Pu1Zz05wesw/edit#slide=id.p)
 
 The Jamvent prototype currently is contolled by Labview and a test and measurement hardware package from National instruments.
 The designers of this system desire to have a more low cost solution for the control of this prototype.  This wiki is an attempt to organize information for that effort.
 * Location of documents for Jamvent: [gdrive](https://drive.google.com/drive/folders/1kQiW6Ypu2XGE8xEUL0YzijkGfQwSeBVa)
-
-* Work breakdown [tasklist](https://github.com/JamVent/wiki/wiki/initial-workbreakdown.)
 
 * Hardware Documentation:
   * [Design Document v4.1](https://drive.google.com/drive/folders/10yVizxQ3oc7VJxbMRITVX3mQtAPgh1K1)
