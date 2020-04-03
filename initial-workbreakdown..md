@@ -1,6 +1,7 @@
-# Initial work breakdown (subject to change and review).
+# Initial work breakdown 
+**subject to change and review**
 
-(in no specific order).
+_in no specific order_
 
 * Review Labview Implementation.
   * Do block diagram of gross level design.
