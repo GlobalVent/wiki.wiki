@@ -18,5 +18,6 @@ The designers of this system desire to have a more low cost solution for the con
 * Labview stuff:
   * Code: [drive](https://drive.google.com/drive/folders/1jdtgmj5mtxKU-2uJG3a2V4jsvOWYQI4B)
   * Screen dump of code: [drive](https://drive.google.com/drive/folders/1a3JHrj9OEu7NJoMsYYhj76hsu--jRxqI)
+* Saftey requirements: [wiki](https://github.com/JamVent/wiki/wiki/Safety-FPGA-Requirements)
 * Misc Docs: [link](https://github.com/JamVent/wiki/wiki/Misc-Docs)
-* 
+
