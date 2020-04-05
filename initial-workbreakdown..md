@@ -4,12 +4,12 @@
 _in no specific order_
 
 - [ ] Review Labview Implementation.
-  - [ ] Do block diagram of gross level design.
+  - [x] Do block diagram of gross level design.
   - [ ] extract transfer functions from the implementation.
 - [ ] Spell out control requirements.
-  - [ ] control hardware. (Raspbery Pi)
-  - [ ] display.  (Raspberry Pi LCD display)
-  - [ ] user input. (single rotary dial with push button)
+  - [x] control hardware. (Raspbery Pi)
+  - [x] display.  (Raspberry Pi LCD display)
+  - [x] user input. (single rotary dial with push button)
 - [ ] select Target OS (raspberian, or some other linux).
 - [ ] Select software dev language.
   * C, C++, Python?
