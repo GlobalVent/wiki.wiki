@@ -13,10 +13,12 @@ _in no specific order_
 * Select a hardware platform.
   * early proof of concepts?
 * Select software dev language.
+  * C, C++, Python?
 * Select software dev tools.
 * Setup Software dev environment for multiple team members to use.
   * decide on what OS's supported.
-  * examine the possibility of using containers or vm's to standardize the dev.
+  * examine the possibility of using containers or vm's to standardize the dev (Vagrant).
+* Decide if we want to have a Software Model of the hardware for SW dev?..
 * Design software Architecture (the simpler the better).
 * software test and validation plan.
   * define approach and requirements.
