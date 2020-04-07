@@ -10,10 +10,13 @@ _in no specific order_
   - [x] control hardware. (Raspbery Pi)
   - [x] display.  (Raspberry Pi LCD display)
   - [x] user input. (single rotary dial with push button)
-- [ ] select Target OS (raspberian, or some other linux).
+- [x] select Target OS (raspberian, or some other linux).
+    * raspbain desktop (minimal install for dev) https://github.com/JamVent/wiki/issues/5
 - [ ] Select software dev language.
   * C, C++, Python?
 - [ ] Select software dev tools.
+- [ ] Select Gui Framework to use
+  - [ ] proof of concept demonstrating Gui with language and dev tools.
 - [ ] Setup Software dev environment for multiple team members to use.
   - [ ] decide on what OS's supported.
   - [ ] examine the possibility of using containers or vm's to standardize the dev (Vagrant).
