@@ -14,9 +14,11 @@ _in no specific order_
     * raspbain desktop (minimal install for dev) https://github.com/JamVent/wiki/issues/5
 - [ ] Select software dev language.
   * C, C++, Python?
+  - [ ] Select Which flavor of the language (python 3.7 and friends, or c++14, c++17, etc) some of this may be driven by the gui framework
 - [ ] Select software dev tools.
 - [ ] Select Gui Framework to use
   - [ ] proof of concept demonstrating Gui with language and dev tools.
+  - [ ] what choice of language standard will this ditcate
 - [ ] Setup Software dev environment for multiple team members to use.
   - [ ] decide on what OS's supported.
   - [ ] examine the possibility of using containers or vm's to standardize the dev (Vagrant).
