@@ -2,8 +2,10 @@
 
 This wiki is an attempt to keep things organized for the software development for jamvent.
 
-Jamvent is is part of the Mass General Brigham Center for COVID Innovation [link](https://covidinnovation.partners.org/)
-* Jamvent Webpage: [web](https://www.imperial-consultants.co.uk/areasofexpertise/emergency-ventilator/)
+JamVent is a pandemic ventilator design from Imperial College London
+
+Jamvent Webpage
+This wiki will serve to document questions around the design and functionality and to coordinate efforts a new control system in conjunction with the MGB Covid innovation group
 
 The Jamvent prototype currently is contolled by Labview and a test and measurement hardware package from National instruments.
 The designers of this system desire to have a more low cost solution for the control of this prototype.  This wiki is an attempt to organize information for that effort.
