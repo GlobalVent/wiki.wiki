@@ -11,7 +11,7 @@ The designers of this system desire to have a more low cost solution for the con
 
 * Project Management folder: [gdrive](https://drive.google.com/drive/folders/1yq_DNtv-JqbGgNawlf91kPG9mLDPDVk3)
 * Location of documents for Jamvent: [gdrive](https://drive.google.com/drive/folders/1kQiW6Ypu2XGE8xEUL0YzijkGfQwSeBVa)
-* Preliminiary Work Breakdown (initial tasks): [link](https://github.com/JamVent/wiki/wiki/initial-workbreakdown.)
+* Preliminary Work Breakdown (initial tasks): [link](https://github.com/JamVent/wiki/wiki/initial-workbreakdown.)
 * Hardware Documentation:
   * Design Document v4.1: [drive](https://drive.google.com/drive/folders/10yVizxQ3oc7VJxbMRITVX3mQtAPgh1K1)
   * BOM [v3](https://drive.google.com/drive/folders/11r_SwiGpyp0tAM6u1-YZdiaAz3WB367z)
