@@ -13,7 +13,7 @@ A couple of wikkid cool things:
 Here's how I got it working:
 
 1. Obtain a Micro SD card of at least 16 GB and as fast as possible - these specs become important later in this document.
-2. Install Raspian on the Pi using that micro SD card. I used the February 2020 version found [here](https://www.raspberrypi.org/downloads/raspbian/) and the setup instructions found [here](https://www.raspberrypi.org/documentation/installation/installing-images/README.md), with a monitor, keyboard and mouse. Instructions for a headless Raspberry Pi Dev Os Setup will probably work too.
+2. Install Raspian on the Pi using that micro SD card. I used the February 2020 version found [here](https://www.raspberrypi.org/downloads/raspbian/) and the setup instructions found [here](https://www.raspberrypi.org/documentation/installation/installing-images/README.md), with a monitor, keyboard and mouse. Instructions for a headless [Raspberry Pi Dev Os Setup](https://github.com/JamVent/wiki/wiki/Raspberry-Pi-Dev-Os-Setup) will probably work too.
 3. After installation, check the IP address (assuming DHCP) and enable SSH.
 4. Download and installation instructions for [VisualGDB](https://visualgdb.com/download/). **Note that as of 2020-04-12, the Beta version (5.5 Preview 4) on that page is needed for this configuration (using CMake)**.
 
@@ -21,7 +21,7 @@ Now, try the first option, cross compilation (builds on PC and runs on PI). Foll
 
 The second option, build and run on the Pi, takes a little more work. Through a little trial and error, I find that I needed to follow instructions on [this page](https://visualgdb.com/documentation/cmake/annotations/) on the Pi to add some stuff so it builds properly. This build takes a while (probably an hour+) and seems to be SD-card speed-limited, and requires an SD card > 8 GB (my 8 GB card ran out of space and crashed).
 
-Now follow the instructions [here](https://visualgdb.com/tutorials/linux/qt/cmake/) to create and build a Qt demo app. NOTE: the one deviation that I had to make was to explicitly change the Pi's path to CMake binary from VisualGDB/$(ConfigurationName) to /usr/local/bin:
+Now follow the instructions [here](https://visualgdb.com/tutorials/linux/qt/cmake/) to create and build a Qt demo app. NOTE: the one deviation that I had to make was to explicitly change the Pi's path to CMake binary from VisualGDB/$(ConfigurationName) to /usr/local/bin: <image pending pull request>
 
 
 
