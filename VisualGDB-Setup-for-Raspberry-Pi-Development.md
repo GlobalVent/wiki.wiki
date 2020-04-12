@@ -21,11 +21,7 @@ Now, try the first option, cross compilation (builds on PC and runs on PI). Foll
 
 The second option, build and run on the Pi, takes a little more work. Through a little trial and error, I find that I needed to follow instructions on [this page](https://visualgdb.com/documentation/cmake/annotations/) on the Pi to add some stuff so it builds properly. This build takes a while (probably an hour+) and seems to be SD-card speed-limited, and requires an SD card > 8 GB (my 8 GB card ran out of space and crashed).
 
-Now follow the instructions [here](https://visualgdb.com/tutorials/linux/qt/cmake/) to create and build a Qt demo app. NOTE: the one deviation that I had to make was to set
-
-
-Note that the first time I installed t
+Now follow the instructions [here](https://visualgdb.com/tutorials/linux/qt/cmake/) to create and build a Qt demo app. NOTE: the one deviation that I had to make was to explicitly change the Pi's path to CMake binary from VisualGDB/$(ConfigurationName) to /usr/local/bin:
 
 
 
-Second option, 
