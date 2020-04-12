@@ -1,4 +1,4 @@
-[VisualGDB](https://visualgdb.com/) is a very helpful plugin for [Visual Studio](https://visualstudio.microsoft.com/downloads/) for cross-platform development - everything from bare-metal microcontrollers to Linux systems. It relieves a ton of the drudge work involved in setting up tool chains, and provides a great IDE through Visual Studio. Visual Studio Community Edition is free, VisualGDB is $109 for the Linux Edition; I purchased the Custom Edition a year or so ago for about $200 for use with microcontrollers, too.
+[VisualGDB](https://visualgdb.com/) is a very helpful plugin for [Visual Studio](https://visualstudio.microsoft.com/downloads/) for cross-platform development - everything from bare-metal microcontrollers to Linux systems. It relieves a ton of the drudge work involved in setting up tool chains, and provides a great IDE through Visual Studio. Visual Studio Community Edition is free, VisualGDB has a free uncrippled 30-day eval, then is $109 for the Linux Edition; I purchased the Custom Edition a year or so ago for about $200 for use with microcontrollers, too.
 
 Note that I used a Raspberry 3 B+, but I'm suspecting it works on the 4 as well.
 
