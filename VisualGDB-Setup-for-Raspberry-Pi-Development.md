@@ -10,4 +10,5 @@ A couple of wikkid cool things:
 
 Here's how I got it working:
 
-1. Download 
+1. Install Raspian on the Pi. I used the February 2020 version found [here](https://www.raspberrypi.org/downloads/raspbian/) and the setup instructions found [here](https://www.raspberrypi.org/documentation/installation/installing-images/README.md).
+1. Download and installation instructions for [VisualGDB](https://visualgdb.com/download/). Note that as of 2020-04-12, the Beta version (5.5 Preview 4) on that page is needed for this configuration (using CMake).
