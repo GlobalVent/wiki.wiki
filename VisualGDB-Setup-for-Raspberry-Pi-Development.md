@@ -1,5 +1,7 @@
 [VisualGDB](https://visualgdb.com/) is a very helpful plugin for [Visual Studio](https://visualstudio.microsoft.com/downloads/) for cross-platform development - everything from bare-metal microcontrollers to Linux systems. It relieves a ton of the drudge work involved in setting up tool chains, and provides a great IDE through Visual Studio. Visual Studio Community Edition is free, VisualGDB is $109 for the Linux Edition; I purchased the Custom Edition a year or so ago for about $200 for use with microcontrollers, too.
 
+Note that I used a Raspberry 3 B+, but I'm suspecting it works on the 4 as well.
+
 In this case we'll install and configure VisualGDB to create/build versions a C++/Qt project that:
 1. compiles on the PC and runs on the Pi, or
 2. compiles and runs on the Pi
@@ -10,5 +12,20 @@ A couple of wikkid cool things:
 
 Here's how I got it working:
 
-1. Install Raspian on the Pi. I used the February 2020 version found [here](https://www.raspberrypi.org/downloads/raspbian/) and the setup instructions found [here](https://www.raspberrypi.org/documentation/installation/installing-images/README.md).
-1. Download and installation instructions for [VisualGDB](https://visualgdb.com/download/). Note that as of 2020-04-12, the Beta version (5.5 Preview 4) on that page is needed for this configuration (using CMake).
+1. Obtain a Micro SD card of at least 16 GB and as fast as possible - these specs become important later in this document.
+2. Install Raspian on the Pi using that micro SD card. I used the February 2020 version found [here](https://www.raspberrypi.org/downloads/raspbian/) and the setup instructions found [here](https://www.raspberrypi.org/documentation/installation/installing-images/README.md), with a monitor, keyboard and mouse. Instructions for a headless Raspberry Pi Dev Os Setup will probably work too.
+3. After installation, check the IP address (assuming DHCP) and enable SSH.
+4. Download and installation instructions for [VisualGDB](https://visualgdb.com/download/). **Note that as of 2020-04-12, the Beta version (5.5 Preview 4) on that page is needed for this configuration (using CMake)**.
+
+Now, try the first option, cross compilation (builds on PC and runs on PI). Follow instructions [here](https://visualgdb.com/tutorials/raspberry/crosscompiler/), and everything is installed including a starter Qt app. For me, this just worked, although it took 10 minutes or so to run the first time as the VisualGDB keeps a copy of the Pi image on the PC and had to copy this over. Note that VisualGDB deals with synchronizing this at each build, and only syncs changed files - much faster.
+
+The second option, build and run on the Pi, takes a little more work. Through a little trial and error, I find that I needed to follow instructions on [this page](https://visualgdb.com/documentation/cmake/annotations/) on the Pi to add some stuff so it builds properly. This build takes a while (probably an hour+) and seems to be SD-card speed-limited, and requires an SD card > 8 GB (my 8 GB card ran out of space and crashed).
+
+Now follow the instructions [here](https://visualgdb.com/tutorials/linux/qt/cmake/) to create and build a Qt demo app. NOTE: the one deviation that I had to make was to set
+
+
+Note that the first time I installed t
+
+
+
+Second option, 
