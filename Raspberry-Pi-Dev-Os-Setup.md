@@ -105,3 +105,14 @@ so on the rpi in a terminal screen do.
 > right after the rootwait
 > then reboot
 > 
+
+as this was not quite enough...
+
+and also add:
+> nano /home/pi/.config/lxsession/LXDE-pi/autostart
+> Add these 3 lines at the end:
+> Code: Select all
+
+> @xset s noblank
+> @xset s off
+> @xset s -dpms
