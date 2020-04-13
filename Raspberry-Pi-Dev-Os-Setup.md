@@ -1,5 +1,24 @@
 This page describes a standardized development setup for the raspberry pi for this project.
 
+Additional hardware needed to bring this up:
+
+* 16GB or larger SD card (I used a 64GB)
+* Usb keyboard.
+* HDMI monitor (unless you are bringing it up with the TFT display)
+* Windows or MAC computer.
+
+
+The following are the configuration needed to do an initial bringup
+* Raspberry 3 configuration
+  * HDMI  cable
+  *  > 1.8 amp power supply (> 9 watts).
+  * micro usb cable for power.
+
+* Raspberry pi 4 configuration
+  * mini HDMI cable or HDMI cable with mini adapter.
+  * > 3 amp power supply (> 15 watts). -- (> 5 amps - 25 watts if you also power the TFT display).
+  * usb C cable to for power
+
 ## Download Raspbain Desktop and burn it onto a Sim card.
 Raspbian installation guide: downloaded:
 https://downloads.raspberrypi.org/raspbian/images/raspbian-2020-02-14/2020-02-13-raspbian-buster.zip
