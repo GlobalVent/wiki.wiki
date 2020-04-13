@@ -110,9 +110,10 @@ as this was not quite enough...
 
 and also add:
 > nano /home/pi/.config/lxsession/LXDE-pi/autostart
+>
 > Add these 3 lines at the end:
 > Code: Select all
 
-> @xset s noblank
-> @xset s off
-> @xset s -dpms
+> @xset s noblank <br>
+> @xset s off <br>
+> @xset s -dpms <br>
