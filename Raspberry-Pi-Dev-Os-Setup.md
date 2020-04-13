@@ -94,3 +94,14 @@ pi@rpi01:/boot $ sudo reboot
 for Real VNC the configuration looks like this:
 ![image](https://user-images.githubusercontent.com/38866041/78704047-42130300-78d9-11ea-9d6a-498b080dfd8b.png)
 
+for our setup we need to also disable turning off the display:
+
+so on the rpi in a terminal screen do.
+
+> sudo nano  /boot/cmdline.txt *
+> and add
+>
+> consoleblank=0
+> right after the rootwait
+> then reboot
+> 
