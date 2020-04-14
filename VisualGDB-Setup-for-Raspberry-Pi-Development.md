@@ -17,10 +17,13 @@ Here's how I got it working:
 3. After installation, check the IP address (assuming DHCP) and enable SSH.
 4. Download and installation instructions for [VisualGDB](https://visualgdb.com/download/). **Note that as of 2020-04-12, the Beta version (5.5 Preview 4) on that page is needed for this configuration (using CMake)**.
 
+### build with cross compiler
 Now, try the first option, cross compilation (builds on PC and runs on PI). Follow instructions [here](https://visualgdb.com/tutorials/raspberry/crosscompiler/), and everything is installed including a starter Qt app. For me, this just worked, although it took 10 minutes or so to run the first time as the VisualGDB keeps a copy of the Pi image on the PC and had to copy this over. Note that VisualGDB deals with synchronizing this at each build, and only syncs changed files - much faster.
 
+### build on the pi
 The second option, build and run on the Pi, takes a little more work. Through a little trial and error, I find that I needed to follow instructions on [this page](https://visualgdb.com/documentation/cmake/annotations/) on the Pi to add some stuff so it builds properly. This build takes a while (probably an hour+) and seems to be SD-card speed-limited, and requires an SD card > 8 GB (my 8 GB card ran out of space and crashed).
 
+### Qtbuild
 Now follow the instructions [here](https://visualgdb.com/tutorials/linux/qt/cmake/) to create and build a Qt demo app. NOTE: the one deviation that I had to make was to explicitly change the Pi's path to CMake binary from VisualGDB/$(ConfigurationName) to /usr/local/bin: <image pending pull request>
 
 
