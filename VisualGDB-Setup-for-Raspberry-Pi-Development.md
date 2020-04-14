@@ -26,5 +26,8 @@ The second option, build and run on the Pi, takes a little more work. Through a 
 ### Qtbuild
 Now follow the instructions [here](https://visualgdb.com/tutorials/linux/qt/cmake/) to create and build a Qt demo app. NOTE: the one deviation that I had to make was to explicitly change the Pi's path to CMake binary from VisualGDB/$(ConfigurationName) to /usr/local/bin: ![CMake Adjustment for VisualGDB](https://raw.githubusercontent.com/JamVent/wiki/master/VisualGDBPathChange.PNG)
 
+### note for qt with visual studio
+when I first tried to open QT UI doc to edit- I had to specify path to qt's designer.exe which I found under C:\Qt\5.12.5\msvc2015_64\bin . Should be similar for diff version/compiler
+Also I saw you can add QT VS Tools extension(under extensions). Note Visual studio doesnt like mingw... but likes mscv...
 
 
