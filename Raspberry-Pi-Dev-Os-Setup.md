@@ -109,11 +109,10 @@ so on the rpi in a terminal screen do.
 as this was not quite enough...
 
 and also add:
-> nano /home/pi/.config/lxsession/LXDE-pi/autostart
+> sudo nano /etc/xdg/lxsession/LXDE-pi/autostart
 >
 > Add these 3 lines at the end:
 > Code: Select all
 
-> @xset s noblank <br>
 > @xset s off <br>
-> @xset s -dpms <br>
+> @xset -dpms <br>
