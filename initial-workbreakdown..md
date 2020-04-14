@@ -12,7 +12,7 @@ _in no specific order_
   - [x] user input. (single rotary dial with push button)
 - [x] select Target OS (raspberian, or some other linux).
     * raspbain desktop (minimal install for dev) https://github.com/JamVent/wiki/issues/5
-- [] Select software dev language.
+- [ ] Select software dev language.
   - [x] C, C++, Python?  ( selected C++)
   - [ ] Select Which flavor of the language (python 3.7 and friends, or c++14, c++17, etc) some of this may be driven by the gui framework
 - [ ] Select software dev tools.
