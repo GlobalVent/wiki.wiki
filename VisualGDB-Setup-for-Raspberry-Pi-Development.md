@@ -31,3 +31,31 @@ when I first tried to open QT UI doc to edit- I had to specify path to qt's desi
 Also I saw you can add QT VS Tools extension(under extensions). Note Visual studio doesnt like mingw... but likes mscv...
 
 
+### NOTE about QT versions and available libraries.
+When VisualGDB sets up the toolchain for a crosscompile and QT, it downloads a pre-commpiled version of QT version 5.11.3.  NOTE: this is found in the archives, when loading and setting up QT Creator.  
+
+Not all the Widgets and tools available for QT are available in this version.  
+
+I found the version downloaded and preconfigured with VisualQT here: (NOTE No QtCharts)...
+```
+ls -l C:/SysGCC/raspberry/arm-linux-gnueabihf/sysroot/usr/include/arm-linux-gnueabihf/qt5     
+
+    Directory: C:\SysGCC\raspberry\arm-linux-gnueabihf\sysroot\usr\include\arm-linux-gnueabihf\qt5
+
+
+Mode                LastWriteTime         Length Name
+----                -------------         ------ ----
+d-----        4/14/2020   3:44 PM                QtConcurrent
+d-----        4/14/2020   3:44 PM                QtCore
+d-----        4/14/2020   3:44 PM                QtDBus
+d-----        4/14/2020   3:44 PM                QtGui
+d-----        4/14/2020   3:44 PM                QtNetwork
+d-----        4/14/2020   3:44 PM                QtOpenGL
+d-----        4/14/2020   3:44 PM                QtOpenGLExtensions
+d-----        4/14/2020   3:44 PM                QtPlatformHeaders
+d-----        4/14/2020   3:44 PM                QtPrintSupport
+d-----        4/14/2020   3:44 PM                QtSql
+d-----        4/14/2020   3:44 PM                QtTest
+d-----        4/14/2020   3:44 PM                QtWidgets
+d-----        4/14/2020   3:44 PM                QtXml
+```
