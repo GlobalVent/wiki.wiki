@@ -59,3 +59,10 @@ d-----        4/14/2020   3:44 PM                QtTest
 d-----        4/14/2020   3:44 PM                QtWidgets
 d-----        4/14/2020   3:44 PM                QtXml
 ```
+
+When I contacted VisualGDB support about using other verions of QT the reply here: https://github.com/JamVent/wiki/issues/32#issuecomment-617419247
+
+Which basically said they would help us set this up via a shared session at a cost of $300/hr.
+hm....
+
+So, i would recommend we limit the widgets we use to the ones that come with VisualGDB....
