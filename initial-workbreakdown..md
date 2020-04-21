@@ -12,20 +12,21 @@ _in no specific order_
   - [x] user input. (single rotary dial with push button)
 - [x] select Target OS (raspberian, or some other linux).
     * raspbain desktop (minimal install for dev) https://github.com/JamVent/wiki/issues/5
-- [ ] Select software dev language.
+- [x] Select software dev language.
   - [x] C, C++, Python?  ( selected C++)
-  - [ ] Select Which flavor of the language (python 3.7 and friends, or c++14, c++17, etc) some of this may be driven by the gui framework
-- [ ] Select software dev tools.
-  - [ ] preliminary selection VisualGDB, need license $$ ($160 a seat)
+  - [x] Select Which flavor of the language (python 3.7 and friends, or c++14, c++17, etc) some of this may be driven by the gui framework
+- [x] Select software dev tools.
+  - [x] preliminary selection VisualGDB, need license $$ ($160 a seat)
 - [x] Select Gui Framework to use
   - [x] proof of concept demonstrating Gui with language and dev tools.  (QT)
   - [x] what choice of language standard will this dictate (C++)
-- [ ] Setup Software dev environment for multiple team members to use.
+- [x] Setup Software dev environment for multiple team members to use.
   - [x] decide on what OS's supported. 
      * VisualGDB (Windows only), 
      * NOTE: may have to revisit, need license $$ ($160 a seat).
-  - [ ] examine the possibility of using containers or vm's to standardize the dev (Vagrant).
+  - [x] examine the possibility of using containers or vm's to standardize the dev (Vagrant).
      * cygwin and vagrant + QT was a unending series of errors to fix...
+     * Not using this tech...
 - [x] Decide if we want to have a Software Model of the hardware for SW dev?..
      * yes we do, this will expedite the testing.
 - [ ] Design software Architecture (the simpler the better).\
