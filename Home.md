@@ -18,6 +18,7 @@ The designers of this system desire to have a more low cost solution for the con
   * BOM [v3] @todo upload to github
   * Control System Block Diagram: @todo upload to github
   * Barth Controller docs" @todo upload to github
+  * Pinouts and I2C info for stand-alone controller board, for Raspberry Pi and CPLD: [link](https://github.com/JamVent/electronics/blob/master/RPi_cape/0%20pinouts%20for%20software.ods)
 * Labview stuff:
   * Code: @todo upload to github
   * Screen dump of code: @todo upload to github
