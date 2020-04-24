@@ -15,7 +15,9 @@ Here's how I got it working:
 1. Obtain a Micro SD card of at least 16 GB and as fast as possible - these specs become important later in this document.
 2. Install Raspian on the Pi using that micro SD card. I used the February 2020 version found [here](https://www.raspberrypi.org/downloads/raspbian/) and the setup instructions found [here](https://www.raspberrypi.org/documentation/installation/installing-images/README.md), with a monitor, keyboard and mouse. Instructions for a headless [Raspberry Pi Dev Os Setup](https://github.com/JamVent/wiki/wiki/Raspberry-Pi-Dev-Os-Setup) will probably work too.
 3. After installation, check the IP address (assuming DHCP) and enable SSH.
-4. Download and installation instructions for [VisualGDB](https://visualgdb.com/download/). **Note that as of 2020-04-12, the Beta version (5.5 Preview 4) on that page is needed for this configuration (using CMake)**.
+4. Download and installation instructions for [VisualGDB](https://visualgdb.com/download/). 
+
+#### **NOTE: that as of 2020-04-12, the Beta version (5.5 Preview 4) on that page is needed for this configuration (using CMake)**.
 
 ### build with cross compiler
 Now, try the first option, cross compilation (builds on PC and runs on PI). Follow instructions [here](https://visualgdb.com/tutorials/raspberry/crosscompiler/), and everything is installed including a starter Qt app. For me, this just worked, although it took 10 minutes or so to run the first time as the VisualGDB keeps a copy of the Pi image on the PC and had to copy this over. Note that VisualGDB deals with synchronizing this at each build, and only syncs changed files - much faster.
