@@ -1,0 +1,1 @@
+[Interesting 510(k) summary](https://www.accessdata.fda.gov/cdrh_docs/pdf16/K161450.pdf) for the Hamilton C-3 ventilator, cleared 2017. In particular, it lists the standards it complies with, and the comparison against predicate devices might be helpful in understanding what should be pointed out to the FDA for our device.
