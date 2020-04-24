@@ -25,4 +25,5 @@ The designers of this system desire to have a more low cost solution for the con
 * Software Dev [link](https://github.com/JamVent/wiki/wiki/Software-Dev-Info)
 * Safety requirements: [wiki](https://github.com/JamVent/wiki/wiki/Safety-FPGA-Requirements)
 * Misc Docs: [wiki](https://github.com/JamVent/wiki/wiki/Misc-Docs)
+* [Quality and Regulatory](https://github.com/JamVent/wiki/wiki/Quality-and-Regulatory)
 
