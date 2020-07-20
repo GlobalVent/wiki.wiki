@@ -68,3 +68,18 @@ Which basically said they would help us set this up via a shared session at a co
 hm....
 
 So, i would recommend we limit the widgets we use to the ones that come with VisualGDB....
+
+### NOTE jamventgui/JamventGui Requires Qt Serial Port Library
+
+You will need to install it on the pi and sync sysroot in VisualGDB.
+
+On your pi, do the following
+```
+sudo apt-get update
+sudo apt-get install libqt5serialport5-dev
+```
+And then from VisualGDB/Visual Studio sync sysroot
+1. Project > VisuualGDB Project Properties > CMake project settings > Build Tools
+2. Click Sychronize sysroot button on right.
+
+
