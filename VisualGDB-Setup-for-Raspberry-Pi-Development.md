@@ -28,10 +28,46 @@ The second option, build and run on the Pi, takes a little more work. Through a 
 ### Qtbuild
 Now follow the instructions [here](https://visualgdb.com/tutorials/linux/qt/cmake/) to create and build a Qt demo app. NOTE: the one deviation that I had to make was to explicitly change the Pi's path to CMake binary from VisualGDB/$(ConfigurationName) to /usr/local/bin: ![CMake Adjustment for VisualGDB](https://raw.githubusercontent.com/JamVent/wiki/master/VisualGDBPathChange.PNG)
 
+### Run on the Pi
+If you have things set up correctly with your RPI, pressing the Start
+(preceded by green triangle) button in VGDB, will copy the files to
+your RPI /home/pi and run the exe.
+
+Problem is that it won't show up on your PC, you have to log into RPI
+Desktop to see the app running.
+
+You will need to have a keyboard/monitor on the RPI to see the application
+or I would recommend VNC Connect desktop sharing like I use.
+https://www.realvnc.com/en/connect/
+
+Once you have the files on the RPI you can run from a terminal.
+
+On the RPI
+```
+pi@jpwrpi02:~ $ pwd
+/home/pi
+pi@jpwrpi02:~ $ ls J* C*
+Config.json  JamventGui
+```
+
+* JamventGui is the exe.
+* Config.json is a configuration file that is read on startup.
+
+To run the GUI
+```
+pi@jpwrpi02:~ $ ./JamventGui
+```
+
+* Will start in the Power Up Screen.
+* Treatment button will take you to main Treatment screen.
+* Esc key will exit the application.
+
+Also, when you start an application from VGDB you can debug, set
+breakpoints, examine data, ...
+
 ### note for qt with visual studio
 when I first tried to open QT UI doc to edit- I had to specify path to qt's designer.exe which I found under C:\Qt\5.12.5\msvc2015_64\bin . Should be similar for diff version/compiler
 Also I saw you can add QT VS Tools extension(under extensions). Note Visual studio doesnt like mingw... but likes mscv...
-
 
 ### NOTE about QT versions and available libraries.
 When VisualGDB sets up the toolchain for a crosscompile and QT, it downloads a pre-commpiled version of QT version 5.11.3.  NOTE: this is found in the archives, when loading and setting up QT Creator.  
