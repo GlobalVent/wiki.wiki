@@ -105,6 +105,19 @@ hm....
 
 So, i would recommend we limit the widgets we use to the ones that come with VisualGDB....
 
+### Accessing I2C/GPIO on the Pi
+
+To enable I2C:
+
+* Start raspi-config: sudo raspi-config.
+* Select option 5 - interfacing options.
+* Select option P5 - I2C and enable
+* Exit raspi-config and reboot the Pi for changes to take effect.
+
+Also, remember to access the GPIO pins you need to elevated privileges
+so run application with sudo.
+
+
 ### NOTE jamventgui/JamventGui Requires Qt Serial Port Library
 
 You will need to install it on the pi and sync sysroot in VisualGDB.
