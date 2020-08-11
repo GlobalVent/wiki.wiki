@@ -131,4 +131,47 @@ And then from VisualGDB/Visual Studio sync sysroot
 1. Project > VisuualGDB Project Properties > CMake project settings > Build Tools
 2. Click Sychronize sysroot button on right.
 
+### Using Branches and Pull Requests with GitHub
+
+Note: This section is under construction as I add to it as I figure out how to use GitHub. J. Wild 08/11/2020
+1. Create a branch using the GitHub website
+
+* Open GitHub Page: https://github.com/GlobalVent/wiki
+* Select the <> Code tab
+* Select the branch pulldown (upper left in tab, set to master orginally) > 
+  - Type in a branch name in the "Find or create a branch" text input: feature/jpw-add-focus-state-to-gui
+  - Select "Create branch: feature/jpw-add-focus-state-to-gui from 'master'"
+
+I used the branch "feature/" prefix as Carly had done. Not sure what conventions
+we plan to follow.  I also included my initials "jpw-" in the branch name.
+
+2. Switch to branch, make modifications, and commit using git-bash/command line.
+
+Use the the git-bash command line to pull and switch to the branch.
+
+```
+~/src/prototypes: [master]
+# Pull to get new created branch into your local repo/clone
+$ git pull
+$ git branch -a | grep jpw
+  remotes/origin/feature/jpw-add-focus-state-to-gui
+~/src/prototypes: [master]
+$ git checkout feature/jpw-add-focus-state-to-gui
+
+# Make modifications and then commit to your local repo
+# -a = adds modified files to be committed.
+$ git commit -a
+```
+
+3. Merge from the main (master) branch and resolve any merge conflicts
+```
+$ git merge origin/master
+```
+
+3. Open a pull request using the GitHub website
+
+4. When pull request is reviewed, merge the pull request using GitHub website
+   (You can delete your branch during/after the merge)
+
+
 
