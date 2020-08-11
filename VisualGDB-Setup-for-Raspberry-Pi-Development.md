@@ -168,9 +168,9 @@ $ git commit -a
 $ git merge origin/master
 ```
 
-3. Open a pull request using the GitHub website
+4. Open a pull request using the GitHub website
 
-4. When pull request is reviewed, merge the pull request using GitHub website
+5. When pull request is reviewed, merge the pull request using GitHub website
    (You can delete your branch during/after the merge)
 
 
