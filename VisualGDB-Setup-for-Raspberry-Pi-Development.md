@@ -133,10 +133,14 @@ And then from VisualGDB/Visual Studio sync sysroot
 
 ### Using Branches and Pull Requests with GitHub
 
-Note: This section is under construction as I add to it as I figure out how to use GitHub. J. Wild 08/11/2020
+Note: This section is under construction. I updated the Open Pull Request section.  Still more to do. J. Wild 08/17/2020
+
 1. Create a branch using the GitHub website
 
-* Open GitHub Page: https://github.com/GlobalVent/wiki
+Go to the prototypes GitHub web page.
+
+GlobalVent / prototypes / <Code> tab (https://github.com/GlobalVent/prototypes)
+
 * Select the <> Code tab
 * Select the branch pulldown (upper left in tab, set to master orginally) > 
   - Type in a branch name in the "Find or create a branch" text input: feature/jpw-add-focus-state-to-gui
@@ -163,15 +167,37 @@ $ git checkout feature/jpw-add-focus-state-to-gui
 $ git commit -a
 ```
 
-3. Merge from the main (master) branch and resolve any merge conflicts
+3. Merge from the main (master) branch to get latest, and resolve any merge conflicts
 ```
 $ git merge origin/master
 ```
 
 4. Open a pull request using the GitHub website
 
+Go to the prototypes GitHub web page.
+
+GlobalVent / prototypes / <Code> tab (https://github.com/GlobalVent/prototypes)
+
+There is a green "Compare & pull request" button
+next to your recently pushed branch (I think). Click it.
+
+* Update the title and description.
+* Add Assignees to review in the right column. I added
+```
+@alcohen alcohen
+@carlyjb carlyjb
+@ajo27 ajo27
+@ralphBellofattoSTX ralphBellofattoSTX
+@dcstraney dcstraney
+```
+* Then click the green "Create pull request" button. Your pull request is now ready to be reviewed.
+
 5. When pull request is reviewed, merge the pull request using GitHub website
    (You can delete your branch during/after the merge)
 
+I'm not sure what conventions we will follow to review and approve. We should discuss as a team.
 
-
+Once you code is reviewed by the team.
+* Click the green Merge pull request button to merge the changes into main.
+* Click Confirm merge.
+* Go ahead and delete the branch, since its changes have been incorporated, with the Delete branch button in the purple box.
