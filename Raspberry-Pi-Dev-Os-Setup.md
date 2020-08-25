@@ -130,4 +130,15 @@ or reboot the Pi.
 3. Set a root password:
 > sudo passwd root
 
+4. To run an X application as root, add with xhost.
+```
+pi@jpwrpi02:~ $ xhost +SI:localuser:root
+localuser:root being added to access control list
+pi@jpwrpi02:~ $ xhost
+access control enabled, only authorized clients can connect
+SI:localuser:root
+SI:localuser:pi
+```
+
+
 Now you should be able to change your VisualGDB's remote deployment settings to deploy and run as root.
