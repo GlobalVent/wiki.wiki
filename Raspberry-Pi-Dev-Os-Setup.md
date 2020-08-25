@@ -124,7 +124,9 @@ Since root privileges are needed for accessing the I2C bus and other hardware, i
 > PermitRootLogin yes
 2. Restart sshd:
 > sudo /etc/init.d/ssh restart
-or reboot the Pi
+
+or reboot the Pi.
+
 3. Set a root password:
 > sudo passwd root
 
