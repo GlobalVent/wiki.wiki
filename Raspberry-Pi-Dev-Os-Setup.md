@@ -116,3 +116,16 @@ and also add:
 
 > @xset s off <br>
 > @xset -dpms <br>
+
+## Enable root logins through ssh
+Since root privileges are needed for accessing the I2C bus and other hardware, it's easiest to have VisualGDB deploy and run executables as root.
+
+1. Edit /etc/ssh/sshd_config as root, and change the line starting with "PermitRootLogin..." to:
+> PermitRootLogin yes
+2. Restart sshd:
+> sudo /etc/init.d/ssh restart
+or reboot the Pi
+3. Set a root password:
+> sudo passwd root
+
+Now you should be able to change your VisualGDB's remote deployment settings to deploy and run as root.
